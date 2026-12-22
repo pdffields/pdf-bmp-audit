@@ -1,0 +1,31 @@
+{
+  "name": "pdf-bmp-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency Node.js CLI to audit PDF page dimensions, predict exact 24-bit and 32-bit uncompressed DIB BMP file sizes per DPI preset, and verify 4-byte row-stride padding.",
+  "bin": {
+    "pdf-bmp-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "pdf-to-bmp",
+    "bmp",
+    "dib",
+    "bitmap",
+    "dpi",
+    "pdf",
+    "cli",
+    "zero-dependency"
+  ],
+  "homepage": "https://www.pdffields.com/pdf-to-bmp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/pdf-bmp-audit.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
